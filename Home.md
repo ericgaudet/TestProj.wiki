@@ -1,3 +1,4 @@
-Welcome to the TestProj wiki!
+**Welcome to the TestProj wiki!**
 
-[Go to the progress log](https://github.com/ericgaudet/TestProj/wiki/Progress-Log)
+To see what the programming team has been up to, just head over 
+[to the progress log](https://github.com/ericgaudet/TestProj/wiki/Progress-Log)
